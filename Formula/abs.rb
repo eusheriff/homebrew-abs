@@ -1,3 +1,5 @@
+require "language/node"
+
 class Abs < Formula
   desc "The sovereign firewall for AI agents"
   homepage "https://abscore.app"
